@@ -1,0 +1,25 @@
+{
+  "name": "rupix-x402",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Rupix x402 Gateway — IDRX-denominated x402-compliant payment gateway on Base L2",
+  "packageManager": "pnpm@9.0.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev": "pnpm -r --parallel dev",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint",
+    "db:migrate": "psql $DATABASE_URL -f packages/facilitator/src/db/schema.sql"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}

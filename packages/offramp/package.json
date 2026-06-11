@@ -1,0 +1,22 @@
+{
+  "name": "@rupix/offramp",
+  "type": "module",
+  "version": "0.1.0",
+  "description": "BullMQ offramp worker: IDRX settlement → IDR bank disbursement via Xendit / Flip.id",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "bullmq": "^5.0.0",
+    "pg": "^8.11.0"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.11.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.4.0"
+  }
+}
